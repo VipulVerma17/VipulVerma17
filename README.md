@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @VipulVerma17
-- 👀 I’m interested in Cyber Security and Software Development 
+- 👀 I’m interested in Cyber Security and Software Development and testing currently qa engineer
 - 🌱 I’m currently learning C C+ frontend and backend 
 - 💞️ I’m looking to collaborate on internships
 - 📫 How to reach me insta-vipulvermaaaa
